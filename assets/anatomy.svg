@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550" role="img" aria-labelledby="title">
+<title id="title">Woven solar textile backpack with a magnified photovoltaic yarn inset and a right-side power system cutaway</title>
+<defs>
+ <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+  <rect width="6" height="6" fill="#ffda4f"/><path d="M0 1h3m0 3h3M1 3v3m3-6v3" stroke="#ac761a" stroke-opacity=".36" stroke-width=".8"/>
+ </pattern>
+ <clipPath id="swatch"><circle cx="87" cy="110" r="60"/></clipPath>
+ <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse">
+  <rect width="7" height="7" fill="#324f3c"/><circle cx="3" cy="3" r="1" fill="#aac28b"/>
+ </pattern>
+</defs>
+<ellipse cx="315" cy="473" rx="215" ry="26" fill="#bad496"/>
+<g stroke="#202e27" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M351 140q13-45 49-34q50 13 58 93l20 187q-9 49-47 62l-24-37q34-10 27-43l-19-168q-7-58-41-64z" fill="url(#mesh)"/>
+ <path d="M259 110v-17q4-32 42-33q38 1 46 36v20l-21-3V96q-3-15-25-15q-22 1-24 16v17z" fill="#3d5339"/>
+ <path d="M179 149q0-25 27-32l124-14q70 19 104 81l28 172q10 56-33 81l-54 26z" fill="#d8a327"/>
+ <path d="M160 175q10-30 48-44l123-23q41 9 55 52l29 247q6 43-37 55l-145 5q-59-1-65-46l-19-203q-3-24 11-43z" fill="url(#weave)"/>
+ <path d="M157 191q84-35 220-42l9 30q-115 10-229 36z" fill="#e8b335"/>
+ <path d="M169 224q78-29 203-34" stroke="#ad7a22" stroke-dasharray="5 6" fill="none"/>
+ <path d="M222 365l159-7l7 65q-1 15-21 18l-121 3q-24-1-25-18z" fill="url(#weave)"/>
+ <path d="M230 374l142-6m-22 1v13" fill="none"/>
+ <path d="M393 302l36-24l23 110q4 23-21 34l-22 11z" fill="#f9edc6" stroke-dasharray="5 6"/>
+ <path d="M402 354l21-12q7-4 9 5l10 46q0 6-6 10l-23 12z" fill="#668066"/>
+ <path d="M412 365l12-7m-9 15 12-7" stroke="#eff3dc"/>
+ <path d="M423 317l18-9q5-1 6 4l3 11q1 4-4 6l-18 8z" fill="#202e27"/>
+ <path d="M432 325l9-4" stroke="#fffcdf" stroke-width="2"/>
+ <path d="M425 351q-2-10 10-20" fill="none" stroke-dasharray="3 4"/>
+</g>
+<path d="M137 148L252 268" stroke="#26382b" stroke-width="2.5" fill="none"/>
+<circle cx="252" cy="268" r="6" fill="#26382b" stroke="#fffdf4" stroke-width="2"/>
+<circle cx="87" cy="110" r="61" fill="#fff7cc"/>
+<g clip-path="url(#swatch)" stroke-linecap="round">
+ <path d="M29 53v115m22-115v115m22-115v115m22-115v115m22-115v115m22-115v115" stroke="#e4ac30" stroke-width="11"/>
+ <path d="M22 70h130m-130 26h130m-130 28h130m-130 26h130" stroke="#f9cf59" stroke-width="12"/>
+ <path d="M43 70h13m34 0h13m-37 26h13m34 0h13m-83 28h13m34 0h13m-37 26h13" stroke="#d8a22d" stroke-width="11"/>
+ <path d="M24 110h126" stroke="#ffd975" stroke-width="15"/>
+ <path d="M30 110h115" stroke="#ad750f" stroke-width="2"/>
+ <g fill="#243647" stroke="#fff7cc" stroke-width="1.1"><rect x="46" y="104" width="15" height="12" rx="2"/><rect x="82" y="104" width="15" height="12" rx="2"/><rect x="118" y="104" width="15" height="12" rx="2"/></g>
+</g>
+<circle cx="87" cy="110" r="61" fill="none" stroke="#26382b" stroke-width="3"/>
+</svg>
