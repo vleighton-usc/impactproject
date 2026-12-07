@@ -23,7 +23,7 @@
  <path d="M402 354l21-12q7-4 9 5l10 46q0 6-6 10l-23 12z" fill="#668066"/>
  <path d="M412 365l12-7m-9 15 12-7" stroke="#eff3dc"/>
  <path d="M423 317l18-9q5-1 6 4l3 11q1 4-4 6l-18 8z" fill="#202e27"/>
- <path d="M432 325l9-4" stroke="#fffcdf" stroke-width="2"/>
+ <path d="M430 320l4-2m3-1 4-2m-9 12 4-2m3-1 4-2" stroke="#fffcdf" stroke-width="1.7"/>
  <path d="M425 351q-2-10 10-20" fill="none" stroke-dasharray="3 4"/>
 </g>
 <path d="M137 148L252 268" stroke="#26382b" stroke-width="2.5" fill="none"/>
