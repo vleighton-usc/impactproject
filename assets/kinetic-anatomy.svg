@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550" role="img" aria-labelledby="title">
+<title id="title">Kinetic backpack rear harness with enlarged textile generator and side pocket cutaway</title>
+<defs>
+ <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse">
+  <rect width="8" height="8" fill="#416047"/><circle cx="2" cy="2" r="1" fill="#a7be7e"/><circle cx="6" cy="6" r="1" fill="#a7be7e"/>
+ </pattern>
+ <pattern id="fabric" width="7" height="7" patternUnits="userSpaceOnUse">
+  <rect width="7" height="7" fill="#ee834c"/><path d="M0 2h4m0 3h3" stroke="#b6522f" stroke-width=".7" opacity=".45"/>
+ </pattern>
+ <clipPath id="inset"><circle cx="88" cy="118" r="64"/></clipPath>
+</defs>
+<ellipse cx="331" cy="474" rx="199" ry="22" fill="#d9b986"/>
+<g stroke="#253329" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M269 121v-23q1-36 45-36q43 0 44 36v24h-20V98q0-16-23-16q-24 0-25 16v21z" fill="#416047"/>
+ <path d="M370 117q65 9 84 71l38 184q12 48-26 74l-60 22z" fill="#c7653b"/>
+ <path d="M185 155q21-39 111-41l62-2q49 0 67 52l33 236q7 60-49 68l-179-4q-54-1-55-51l-14-199q-4-37 24-59z" fill="url(#fabric)"/>
+ <path d="M165 192q92-30 258-25l4 24q-139-4-263 26z" fill="#d77241"/>
+ <path d="M239 242q37-30 115-29q36 0 43 35l19 113q4 41-38 47l-112-2q-36 0-41-36l-13-82q-5-29 27-46z" fill="url(#mesh)"/>
+ <path d="M252 281q22-27 58-24l23 38-6 51-61 10-24-34z" fill="#c9de94" stroke-dasharray="6 5"/>
+ <path d="M209 173q-28 16-25 58l12 119q5 29-4 65l26 12q18-43 9-84l-11-106q-3-25 15-44z" fill="#546e42"/>
+ <path d="M353 175q32 7 44 39l34 142q6 30-7 63l-25-6q10-30 2-54l-35-126q-6-23-27-35z" fill="#546e42"/>
+ <path d="M331 330q40 23 58 55l31 9" fill="none" stroke="#e9f6b5" stroke-dasharray="5 5"/>
+ <path d="M434 303l35-21l19 94q5 24-17 39l-24 12z" fill="#f6deb3" stroke-dasharray="5 5"/>
+ <path d="M446 358l20-12q7-3 9 7l7 31q2 8-5 13l-23 14z" fill="#668066"/>
+ <path d="M453 366l13-7m-10 15 13-7" stroke="#f2f6df"/>
+ <path d="M445 319l18-10q5-2 6 4l3 11q1 5-4 7l-18 9z" fill="#253329"/><path d="M453 326l11-5" stroke="#fff4d9" stroke-width="2"/>
+</g>
+<path d="M139 151L276 302" stroke="#26382b" stroke-width="2.5" fill="none"/>
+<circle cx="276" cy="302" r="5.5" fill="#26382b"/>
+<circle cx="88" cy="118" r="64" fill="#fff1d5"/>
+<g clip-path="url(#inset)" stroke="#26382b" stroke-width="2">
+ <path d="M18 85q16-12 32 0t32 0t32 0t32 0t32 0v18H18z" fill="#e98b60"/>
+ <path d="M18 143q16 12 32 0t32 0t32 0t32 0t32 0v-18H18z" fill="#a0bd77"/>
+ <path d="M63 109v12m-4-8 4-4 4 4m41-4v12m-4-4 4 4 4-4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="88" cy="118" r="64" fill="none" stroke="#26382b" stroke-width="3"/>
+</svg>
