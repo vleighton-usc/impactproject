@@ -101,4 +101,4 @@ footer{padding:2.5rem max(5vw,1rem);background:var(--ink);color:var(--paper)}
 .repair-result ol{padding-left:1.3rem}.repair-result li{margin:.4rem 0}
 @media(max-width:700px){.shop{grid-template-columns:1fr}.shop-gallery figure img{height:clamp(240px,68vw,425px)}}
 
-.lede.intro-lede-wide { max-width: 72ch; }
+.lede.intro-lede-wide { max-width: none; text-wrap: wrap; }
